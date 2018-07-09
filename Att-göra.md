@@ -1,6 +1,9 @@
 * [ ] Hantering av multipla aktier
 * [ ] Jämförande visualisering av olika strategiers resultat
-* [ ] Testdata för stängningspris "Sinus + no trend", Sinus + up trend, Sinus + down trend
+* [ ] Testdata för stängningspris:
+* Sinus + no trend 
+* Sinus + up trend
+* Sinus + down trend
 * [x] Random strategi: 
 * vid varje tidssteg _t_ slumpmässigt BUY, SELL or HOLD.
 
